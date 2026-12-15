@@ -1,0 +1,25 @@
+{
+  "sample": "test",
+  "model": "frozen mixed",
+  "n": 100000,
+  "correct": 84649,
+  "accuracy": 0.84649,
+  "mean_probability": 0.8448484388277755,
+  "ece": 0.0032072135828189567,
+  "bins": 15,
+  "cut": "p_max > 0.90",
+  "kept": 59429,
+  "kept_correct": 58276,
+  "retention": 0.59429,
+  "purity": 0.9805986976055461,
+  "kept_mean_probability": 0.9811982051934921,
+  "closest_to_edge": 2.60196444767935e-06,
+  "smallest_bin_edge_distance": 2.2366494012437954e-07,
+  "sources": 38,
+  "interval": {
+    "level": 0.95,
+    "unit": "production source UUID",
+    "bootstrap_draws": 20000,
+    "seed": 20261211
+  }
+}

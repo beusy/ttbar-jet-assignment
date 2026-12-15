@@ -1,0 +1,12 @@
+{
+  "checkpoint": "inference.ckpt",
+  "sha256": "da9e05f001e0b1360c60fd20dab4f4ccb91760fdbe83800c36c144af04772feb",
+  "best_epoch_zero_based": 19,
+  "epoch_count": 50,
+  "monitor": "validation_average_jet_accuracy",
+  "score": 0.6476166844367981,
+  "decoder": "spanet.evaluation.default_assignment_fn",
+  "git": "46c68051fbc6178b932b8eec562c792886769511",
+  "options_sha256": "3f734c56a3cbf3315530c68dc456c510fc393efddf73d8b667df304e73017000",
+  "event_sha256": "653ff0c30c682ddecbe0300297857c423c20b1519b02f67c524cf7f72aba6a44"
+}

@@ -1,0 +1,58 @@
+INPUTS:
+  SEQUENTIAL:
+    Jets:
+      log1p_pt: none
+      log1p_mass: none
+      eta: none
+      sin_phi: none
+      cos_phi: none
+      PNetB: none
+      ParTPosvsNeg: none
+      Qk05: none
+      PNetCvB: none
+      PNetCvL: none
+      PNetQvG: none
+      UParTB: none
+      UParTCvB: none
+      UParTCvL: none
+      UParTQvG: none
+      RobustParTB: none
+      ParTPositive: none
+      ParTNegative: none
+      ParTZero: none
+      Qk10: none
+      lepton_charge_times_ParTPositiveMinusNegative: none
+      lepton_charge_times_Qk05: none
+      ParTPosvsNeg_valid: none
+      UParTB_valid: none
+      UParTCvB_valid: none
+      UParTCvL_valid: none
+      UParTQvG_valid: none
+      RobustParTB_valid: none
+      ParTPositive_valid: none
+      ParTNegative_valid: none
+      ParTZero_valid: none
+      lepton_charge_times_ParTPositiveMinusNegative_valid: none
+  GLOBAL:
+    Lepton:
+      log1p_pt: none
+      log1p_mass: none
+      eta: none
+      sin_phi: none
+      cos_phi: none
+      charge: none
+    Met:
+      log1p_pt: none
+      sin_phi: none
+      cos_phi: none
+EVENT:
+  had_top:
+  - b: Jets
+  - q1: Jets
+  - q2: Jets
+  lep_top:
+  - b: Jets
+PERMUTATIONS:
+  had_top:
+  - - q1
+    - q2

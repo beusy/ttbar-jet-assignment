@@ -1,0 +1,1895 @@
+{
+  "INPUTS/Event/MET_cos_phi": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/MET_cos_phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/MET_log1p_pt": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/MET_log1p_pt_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/MET_sin_phi": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/MET_sin_phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_charge": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_charge_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_cos_phi": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_cos_phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_eta": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_eta_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_is_electron": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_is_electron_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_is_muon": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_is_muon_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_log1p_pt": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_log1p_pt_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_sin_phi": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/lepton_sin_phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/n_overflow": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/n_overflow_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/n_selected_jets": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/n_selected_jets_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/overflow_max_valid_UParTB": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/overflow_max_valid_UParTB_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/overflow_sum_pt": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/overflow_sum_pt_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/selected_HT": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Event/selected_HT_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Jets/MASK": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/PNetB": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/PNetB_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/PNetCvB": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/PNetCvB_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/PNetCvL": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/PNetCvL_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/PNetCvNotB": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/PNetCvNotB_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/PNetQvG": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/PNetQvG_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/ParTNegative": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/ParTNegative_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/ParTPositive": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/ParTPositive_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/ParTPosvsNeg": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/ParTPosvsNeg_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/ParTZero": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/ParTZero_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/Qk05": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/Qk05_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/Qk10": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/Qk10_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/RobustParTB": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/RobustParTB_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/UParTB": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/UParTB_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/UParTCvB": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/UParTCvB_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/UParTCvL": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/UParTCvL_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/UParTCvNotB": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/UParTCvNotB_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/UParTQvG": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/UParTQvG_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/cos_phi": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/cos_phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/eta": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/eta_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/lepton_charge_times_ParTPositiveMinusNegative": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/lepton_charge_times_ParTPositiveMinusNegative_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/lepton_charge_times_Qk05": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/lepton_charge_times_Qk05_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/lepton_charge_times_Qk10": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/lepton_charge_times_Qk10_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/log1p_mass": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/log1p_mass_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/log1p_pt": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/log1p_pt_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/mass": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/mass_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/phi": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/pt": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/pt_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/sin_phi": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Jets/sin_phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "INPUTS/Lepton/charge": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/charge_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/cos_phi": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/cos_phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/eta": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/eta_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/is_electron": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/is_electron_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/is_muon": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/is_muon_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/mass": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/mass_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/phi": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/pt": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/pt_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/sin_phi": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Lepton/sin_phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Met/cos_phi": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Met/cos_phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Met/phi": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Met/phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Met/pt": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Met/pt_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Met/sin_phi": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "INPUTS/Met/sin_phi_valid": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "META/B0SchemaVersion": {
+    "dtype": "int32",
+    "shape": [
+      "events"
+    ]
+  },
+  "META/event": {
+    "dtype": "uint64",
+    "shape": [
+      "events"
+    ]
+  },
+  "META/ht": {
+    "dtype": "float32",
+    "shape": [
+      "events"
+    ]
+  },
+  "META/jet_nano_index": {
+    "dtype": "int64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "META/luminosityBlock": {
+    "dtype": "uint32",
+    "shape": [
+      "events"
+    ]
+  },
+  "META/nJets": {
+    "dtype": "int64",
+    "shape": [
+      "events"
+    ]
+  },
+  "META/processed_entry": {
+    "dtype": "uint64",
+    "shape": [
+      "events"
+    ]
+  },
+  "META/run": {
+    "dtype": "uint32",
+    "shape": [
+      "events"
+    ]
+  },
+  "META/source_entry": {
+    "dtype": "uint64",
+    "shape": [
+      "events"
+    ]
+  },
+  "META/source_index": {
+    "dtype": "uint32",
+    "shape": [
+      "events"
+    ]
+  },
+  "META/source_uuid": {
+    "dtype": "uint32",
+    "shape": [
+      "events",
+      4
+    ]
+  },
+  "PHYSICS/Jets/eta": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "PHYSICS/Jets/mass": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "PHYSICS/Jets/phi": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "PHYSICS/Jets/pt": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "PHYSICS/Lepton/charge": {
+    "dtype": "int64",
+    "shape": [
+      "events"
+    ]
+  },
+  "PHYSICS/Lepton/eta": {
+    "dtype": "float64",
+    "shape": [
+      "events"
+    ]
+  },
+  "PHYSICS/Lepton/mass": {
+    "dtype": "float64",
+    "shape": [
+      "events"
+    ]
+  },
+  "PHYSICS/Lepton/phi": {
+    "dtype": "float64",
+    "shape": [
+      "events"
+    ]
+  },
+  "PHYSICS/Lepton/pt": {
+    "dtype": "float64",
+    "shape": [
+      "events"
+    ]
+  },
+  "PHYSICS/Met/phi": {
+    "dtype": "float64",
+    "shape": [
+      "events"
+    ]
+  },
+  "PHYSICS/Met/pt": {
+    "dtype": "float64",
+    "shape": [
+      "events"
+    ]
+  },
+  "RAW/Jets/PNetB": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/PNetCvB": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/PNetCvL": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/PNetCvNotB": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/PNetQvG": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/ParTNegative": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/ParTPositive": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/ParTPosvsNeg": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/ParTZero": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/Qk05": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/Qk10": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/RobustParTB": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/UParTB": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/UParTCvB": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/UParTCvL": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/UParTCvNotB": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "RAW/Jets/UParTQvG": {
+    "dtype": "float64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "TARGETS/had_top/MASK": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "TARGETS/had_top/b": {
+    "dtype": "int64",
+    "shape": [
+      "events"
+    ]
+  },
+  "TARGETS/had_top/q1": {
+    "dtype": "int64",
+    "shape": [
+      "events"
+    ]
+  },
+  "TARGETS/had_top/q2": {
+    "dtype": "int64",
+    "shape": [
+      "events"
+    ]
+  },
+  "TARGETS/lep_top/MASK": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "TARGETS/lep_top/b": {
+    "dtype": "int64",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/B0AssignmentMask": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/GenNBJets": {
+    "dtype": "int32",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/GenNBJetsValid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/GenNExtraBQuarks": {
+    "dtype": "int32",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/GenNExtraBQuarksStatus": {
+    "dtype": "int32",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/GenNExtraBQuarksValid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/GenQ1PdgId": {
+    "dtype": "int32",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/GenQ2PdgId": {
+    "dtype": "int32",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/GenWDecay": {
+    "dtype": "int32",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/GenWDecayValid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/GenWLeptonCharge": {
+    "dtype": "int32",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/GenWLeptonFlavor": {
+    "dtype": "uint32",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/Jets/hadron_flavour": {
+    "dtype": "int64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "TRUTH/Jets/is_b": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "TRUTH/Jets/is_b_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "TRUTH/Jets/parton_flavour": {
+    "dtype": "int64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "TRUTH/Jets/parton_flavour_charge": {
+    "dtype": "int64",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "TRUTH/RecoNBJets": {
+    "dtype": "int32",
+    "shape": [
+      "events"
+    ]
+  },
+  "TRUTH/RecoNBJetsValid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/MET_cos_phi": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/MET_cos_phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/MET_log1p_pt": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/MET_log1p_pt_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/MET_sin_phi": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/MET_sin_phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_charge": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_charge_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_cos_phi": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_cos_phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_eta": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_eta_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_is_electron": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_is_electron_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_is_muon": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_is_muon_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_log1p_pt": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_log1p_pt_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_sin_phi": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/lepton_sin_phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/n_overflow": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/n_overflow_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/n_selected_jets": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/n_selected_jets_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/overflow_max_valid_UParTB": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/overflow_max_valid_UParTB_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/overflow_sum_pt": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/overflow_sum_pt_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/selected_HT": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Event/selected_HT_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Jets/PNetB": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/PNetB_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/PNetCvB": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/PNetCvB_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/PNetCvL": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/PNetCvL_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/PNetCvNotB": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/PNetCvNotB_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/PNetQvG": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/PNetQvG_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/ParTNegative": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/ParTNegative_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/ParTPositive": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/ParTPositive_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/ParTPosvsNeg": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/ParTPosvsNeg_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/ParTZero": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/ParTZero_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/Qk05": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/Qk05_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/Qk10": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/Qk10_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/RobustParTB": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/RobustParTB_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/UParTB": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/UParTB_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/UParTCvB": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/UParTCvB_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/UParTCvL": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/UParTCvL_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/UParTCvNotB": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/UParTCvNotB_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/UParTQvG": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/UParTQvG_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/cos_phi": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/cos_phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/eta": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/eta_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/lepton_charge_times_ParTPositiveMinusNegative": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/lepton_charge_times_ParTPositiveMinusNegative_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/lepton_charge_times_Qk05": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/lepton_charge_times_Qk05_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/lepton_charge_times_Qk10": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/lepton_charge_times_Qk10_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/log1p_mass": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/log1p_mass_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/log1p_pt": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/log1p_pt_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/mass": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/mass_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/phi": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/pt": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/pt_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/sin_phi": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Jets/sin_phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events",
+      10
+    ]
+  },
+  "VALIDITY/Lepton/charge": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/charge_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/cos_phi": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/cos_phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/eta": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/eta_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/is_electron": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/is_electron_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/is_muon": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/is_muon_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/mass": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/mass_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/phi": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/pt": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/pt_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/sin_phi": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Lepton/sin_phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Met/cos_phi": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Met/cos_phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Met/phi": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Met/phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Met/pt": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Met/pt_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Met/sin_phi": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "VALIDITY/Met/sin_phi_valid": {
+    "dtype": "bool",
+    "shape": [
+      "events"
+    ]
+  },
+  "WEIGHTS/finalWeight": {
+    "dtype": "float64",
+    "shape": [
+      "events"
+    ]
+  },
+  "WEIGHTS/single_weight_genweight": {
+    "dtype": "float64",
+    "shape": [
+      "events"
+    ]
+  },
+  "WEIGHTS/weight": {
+    "dtype": "float64",
+    "shape": [
+      "events"
+    ]
+  }
+}

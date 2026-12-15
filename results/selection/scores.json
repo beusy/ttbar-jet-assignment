@@ -1,0 +1,1896 @@
+{
+  "split": "selection",
+  "release_file_sha256": null,
+  "sorted_keys_sha256": "ecadf2ebfdf8fc3e39173bafc8663bb1cca09fbd99caa8b44e82ed2f44f2cde6",
+  "rows": 60000,
+  "files": {
+    "mixed": {
+      "path": "selection/mixed.npz",
+      "file_sha256": "5d5143d218a7fe35bbacb5d25f3ab2d1b1189a2141a8b2f56e979047e3c8e166",
+      "identity": "verified UUID and source entry",
+      "invalid_winners": 0
+    },
+    "binned": {
+      "path": "selection/binned.npz",
+      "file_sha256": "55cd26b7fcab611e9be3b33fb88607743522e15285d97c1404ba4b053f41bebc",
+      "identity": "verified UUID and source entry",
+      "invalid_winners": 0
+    },
+    "hytop": {
+      "path": "selection/hytop.npz",
+      "file_sha256": "99c40533790c021009e475d11361bf5b9b74f2ba5a7abf399851947e3dc99e3a",
+      "identity": "verified UUID and source entry",
+      "invalid_winners": 0
+    }
+  },
+  "decoder_check": {
+    "mixed": 0,
+    "binned": 0,
+    "hytop": 0
+  },
+  "interval": {
+    "level": 0.95,
+    "unit": "production source UUID",
+    "bootstrap_draws": 20000,
+    "seed": 20261211
+  },
+  "reference": "mixed",
+  "cohorts": {
+    "all": {
+      "rows": 60000,
+      "reference_scores": {
+        "all": {
+          "n": 60000,
+          "full_assignment": {
+            "first_correct": 50911,
+            "first": {
+              "percent": 84.85166666666667,
+              "interval_percent": [
+                84.5821945841846,
+                85.12322088582347
+              ]
+            }
+          },
+          "W_pair": {
+            "first_correct": 54280,
+            "first": {
+              "percent": 90.46666666666667,
+              "interval_percent": [
+                90.24417759841698,
+                90.6903066470297
+              ]
+            }
+          },
+          "hadronic_b": {
+            "first_correct": 54662,
+            "first": {
+              "percent": 91.10333333333334,
+              "interval_percent": [
+                90.89036815495876,
+                91.32812053092856
+              ]
+            }
+          },
+          "leptonic_b": {
+            "first_correct": 55445,
+            "first": {
+              "percent": 92.40833333333333,
+              "interval_percent": [
+                92.174245981182,
+                92.63881577148442
+              ]
+            }
+          },
+          "hadronic_top": {
+            "first_correct": 51519,
+            "first": {
+              "percent": 85.86500000000001,
+              "interval_percent": [
+                85.61330418024258,
+                86.11990046388269
+              ]
+            }
+          },
+          "truth_in_top_two": {
+            "first_correct": 56566,
+            "first": {
+              "percent": 94.27666666666667,
+              "interval_percent": [
+                94.09864564350252,
+                94.44975975699275
+              ]
+            }
+          }
+        },
+        "four": {
+          "n": 28114,
+          "full_assignment": {
+            "first_correct": 25825,
+            "first": {
+              "percent": 91.8581489649285,
+              "interval_percent": [
+                91.49746626562566,
+                92.22218240700161
+              ]
+            }
+          },
+          "W_pair": {
+            "first_correct": 27034,
+            "first": {
+              "percent": 96.15849754570677,
+              "interval_percent": [
+                95.88997850295706,
+                96.42990679587713
+              ]
+            }
+          },
+          "hadronic_b": {
+            "first_correct": 26058,
+            "first": {
+              "percent": 92.6869175499751,
+              "interval_percent": [
+                92.34464612839733,
+                93.03606465937408
+              ]
+            }
+          },
+          "leptonic_b": {
+            "first_correct": 26429,
+            "first": {
+              "percent": 94.00654478195916,
+              "interval_percent": [
+                93.69827988465258,
+                94.31116086520846
+              ]
+            }
+          },
+          "hadronic_top": {
+            "first_correct": 25825,
+            "first": {
+              "percent": 91.8581489649285,
+              "interval_percent": [
+                91.49746626562566,
+                92.22218240700161
+              ]
+            }
+          },
+          "truth_in_top_two": {
+            "first_correct": 27666,
+            "first": {
+              "percent": 98.4064878708117,
+              "interval_percent": [
+                98.26118061630382,
+                98.54243731996506
+              ]
+            }
+          }
+        },
+        "five": {
+          "n": 19320,
+          "full_assignment": {
+            "first_correct": 15790,
+            "first": {
+              "percent": 81.7287784679089,
+              "interval_percent": [
+                81.23475059829518,
+                82.2406355123741
+              ]
+            }
+          },
+          "W_pair": {
+            "first_correct": 17056,
+            "first": {
+              "percent": 88.2815734989648,
+              "interval_percent": [
+                87.84181838918306,
+                88.73424104891579
+              ]
+            }
+          },
+          "hadronic_b": {
+            "first_correct": 17426,
+            "first": {
+              "percent": 90.19668737060042,
+              "interval_percent": [
+                89.89623335548643,
+                90.50922596972148
+              ]
+            }
+          },
+          "leptonic_b": {
+            "first_correct": 17686,
+            "first": {
+              "percent": 91.5424430641822,
+              "interval_percent": [
+                91.17410609352424,
+                91.89859228852342
+              ]
+            }
+          },
+          "hadronic_top": {
+            "first_correct": 16075,
+            "first": {
+              "percent": 83.20393374741201,
+              "interval_percent": [
+                82.74087410114342,
+                83.70679471277815
+              ]
+            }
+          },
+          "truth_in_top_two": {
+            "first_correct": 17989,
+            "first": {
+              "percent": 93.11076604554866,
+              "interval_percent": [
+                92.77930937711204,
+                93.4588851244865
+              ]
+            }
+          }
+        },
+        "six_plus": {
+          "n": 12566,
+          "full_assignment": {
+            "first_correct": 9296,
+            "first": {
+              "percent": 73.97739933152953,
+              "interval_percent": [
+                73.27817559593652,
+                74.66709669244644
+              ]
+            }
+          },
+          "W_pair": {
+            "first_correct": 10190,
+            "first": {
+              "percent": 81.09183511061595,
+              "interval_percent": [
+                80.3565584451895,
+                81.82734499129015
+              ]
+            }
+          },
+          "hadronic_b": {
+            "first_correct": 11178,
+            "first": {
+              "percent": 88.9543211841477,
+              "interval_percent": [
+                88.40225391798937,
+                89.47285626356698
+              ]
+            }
+          },
+          "leptonic_b": {
+            "first_correct": 11330,
+            "first": {
+              "percent": 90.1639344262295,
+              "interval_percent": [
+                89.66377839620252,
+                90.6520083542945
+              ]
+            }
+          },
+          "hadronic_top": {
+            "first_correct": 9619,
+            "first": {
+              "percent": 76.54782747095337,
+              "interval_percent": [
+                75.7991895028053,
+                77.28934028144671
+              ]
+            }
+          },
+          "truth_in_top_two": {
+            "first_correct": 10911,
+            "first": {
+              "percent": 86.82954002864874,
+              "interval_percent": [
+                86.26772830009983,
+                87.42763396295024
+              ]
+            }
+          }
+        },
+        "extra": {
+          "n": 31886,
+          "full_assignment": {
+            "first_correct": 25086,
+            "first": {
+              "percent": 78.67402621840306,
+              "interval_percent": [
+                78.32788903410145,
+                79.02360628889403
+              ]
+            }
+          },
+          "W_pair": {
+            "first_correct": 27246,
+            "first": {
+              "percent": 85.44815906667503,
+              "interval_percent": [
+                85.09851150145201,
+                85.79711976586897
+              ]
+            }
+          },
+          "hadronic_b": {
+            "first_correct": 28604,
+            "first": {
+              "percent": 89.70708147776453,
+              "interval_percent": [
+                89.49105366996267,
+                89.92871009780782
+              ]
+            }
+          },
+          "leptonic_b": {
+            "first_correct": 29016,
+            "first": {
+              "percent": 90.99918459512011,
+              "interval_percent": [
+                90.72237706627034,
+                91.26782621594995
+              ]
+            }
+          },
+          "hadronic_top": {
+            "first_correct": 25694,
+            "first": {
+              "percent": 80.58081916828702,
+              "interval_percent": [
+                80.26185637576056,
+                80.90383604636426
+              ]
+            }
+          },
+          "truth_in_top_two": {
+            "first_correct": 28900,
+            "first": {
+              "percent": 90.63538857178699,
+              "interval_percent": [
+                90.36382943366145,
+                90.90659393323686
+              ]
+            }
+          }
+        }
+      },
+      "other_to_reference": {
+        "binned": {
+          "all": {
+            "n": 60000,
+            "full_assignment": {
+              "first_correct": 50844,
+              "first": {
+                "percent": 84.74000000000001,
+                "interval_percent": [
+                  84.43808183151282,
+                  85.04797118525242
+                ]
+              },
+              "second_correct": 50911,
+              "second": {
+                "percent": 84.85166666666667,
+                "interval_percent": [
+                  84.5821945841846,
+                  85.12322088582347
+                ]
+              },
+              "fixed": 553,
+              "spoiled": 486,
+              "delta_pp": 0.11166666666666666,
+              "interval_pp": [
+                0.013096060010190832,
+                0.2119149170193654
+              ]
+            },
+            "W_pair": {
+              "first_correct": 54255,
+              "first": {
+                "percent": 90.425,
+                "interval_percent": [
+                  90.2025463923419,
+                  90.65594290590579
+                ]
+              },
+              "second_correct": 54280,
+              "second": {
+                "percent": 90.46666666666667,
+                "interval_percent": [
+                  90.24417759841698,
+                  90.6903066470297
+                ]
+              },
+              "fixed": 343,
+              "spoiled": 318,
+              "delta_pp": 0.04166666666666667,
+              "interval_pp": [
+                -0.03646383718661185,
+                0.12286010632695872
+              ]
+            },
+            "hadronic_b": {
+              "first_correct": 54619,
+              "first": {
+                "percent": 91.03166666666667,
+                "interval_percent": [
+                  90.78122951830746,
+                  91.29349135659953
+                ]
+              },
+              "second_correct": 54662,
+              "second": {
+                "percent": 91.10333333333334,
+                "interval_percent": [
+                  90.89036815495876,
+                  91.32812053092856
+                ]
+              },
+              "fixed": 387,
+              "spoiled": 344,
+              "delta_pp": 0.07166666666666667,
+              "interval_pp": [
+                -0.019974895700590873,
+                0.16207219050851776
+              ]
+            },
+            "leptonic_b": {
+              "first_correct": 55405,
+              "first": {
+                "percent": 92.34166666666667,
+                "interval_percent": [
+                  92.0962183591251,
+                  92.58095420826432
+                ]
+              },
+              "second_correct": 55445,
+              "second": {
+                "percent": 92.40833333333333,
+                "interval_percent": [
+                  92.174245981182,
+                  92.63881577148442
+                ]
+              },
+              "fixed": 358,
+              "spoiled": 318,
+              "delta_pp": 0.06666666666666667,
+              "interval_pp": [
+                -0.013680762449056342,
+                0.15023259846067968
+              ]
+            },
+            "hadronic_top": {
+              "first_correct": 51482,
+              "first": {
+                "percent": 85.80333333333333,
+                "interval_percent": [
+                  85.51172663367552,
+                  86.10926809281759
+                ]
+              },
+              "second_correct": 51519,
+              "second": {
+                "percent": 85.86500000000001,
+                "interval_percent": [
+                  85.61330418024258,
+                  86.11990046388269
+                ]
+              },
+              "fixed": 509,
+              "spoiled": 472,
+              "delta_pp": 0.06166666666666666,
+              "interval_pp": [
+                -0.039219373749671695,
+                0.16538651434022011
+              ]
+            },
+            "truth_in_top_two": {
+              "first_correct": 56543,
+              "first": {
+                "percent": 94.23833333333333,
+                "interval_percent": [
+                  94.06425973728973,
+                  94.41481981023247
+                ]
+              },
+              "second_correct": 56566,
+              "second": {
+                "percent": 94.27666666666667,
+                "interval_percent": [
+                  94.09864564350252,
+                  94.44975975699275
+                ]
+              },
+              "fixed": 255,
+              "spoiled": 232,
+              "delta_pp": 0.03833333333333334,
+              "interval_pp": [
+                -0.03328512581210028,
+                0.11140026095728903
+              ]
+            }
+          },
+          "four": {
+            "n": 28114,
+            "full_assignment": {
+              "first_correct": 25826,
+              "first": {
+                "percent": 91.86170591164544,
+                "interval_percent": [
+                  91.51411097411567,
+                  92.22284814514951
+                ]
+              },
+              "second_correct": 25825,
+              "second": {
+                "percent": 91.8581489649285,
+                "interval_percent": [
+                  91.49746626562566,
+                  92.22218240700161
+                ]
+              },
+              "fixed": 141,
+              "spoiled": 142,
+              "delta_pp": -0.0035569467169381803,
+              "interval_pp": [
+                -0.10336645036729387,
+                0.09622701079318431
+              ]
+            },
+            "W_pair": {
+              "first_correct": 27036,
+              "first": {
+                "percent": 96.16561143914065,
+                "interval_percent": [
+                  95.89238500721494,
+                  96.44647192198963
+                ]
+              },
+              "second_correct": 27034,
+              "second": {
+                "percent": 96.15849754570677,
+                "interval_percent": [
+                  95.88997850295706,
+                  96.42990679587713
+                ]
+              },
+              "fixed": 63,
+              "spoiled": 65,
+              "delta_pp": -0.007113893433876361,
+              "interval_pp": [
+                -0.07497054728499518,
+                0.05729863785920201
+              ]
+            },
+            "hadronic_b": {
+              "first_correct": 26057,
+              "first": {
+                "percent": 92.68336060325815,
+                "interval_percent": [
+                  92.34844625875697,
+                  93.02896284282849
+                ]
+              },
+              "second_correct": 26058,
+              "second": {
+                "percent": 92.6869175499751,
+                "interval_percent": [
+                  92.34464612839733,
+                  93.03606465937408
+                ]
+              },
+              "fixed": 131,
+              "spoiled": 130,
+              "delta_pp": 0.0035569467169381803,
+              "interval_pp": [
+                -0.10288832364493693,
+                0.10480852862248011
+              ]
+            },
+            "leptonic_b": {
+              "first_correct": 26432,
+              "first": {
+                "percent": 94.01721562210999,
+                "interval_percent": [
+                  93.72423303477234,
+                  94.31001835141298
+                ]
+              },
+              "second_correct": 26429,
+              "second": {
+                "percent": 94.00654478195916,
+                "interval_percent": [
+                  93.69827988465258,
+                  94.31116086520846
+                ]
+              },
+              "fixed": 117,
+              "spoiled": 120,
+              "delta_pp": -0.01067084015081454,
+              "interval_pp": [
+                -0.09201943738149161,
+                0.07291309066025844
+              ]
+            },
+            "hadronic_top": {
+              "first_correct": 25826,
+              "first": {
+                "percent": 91.86170591164544,
+                "interval_percent": [
+                  91.51411097411567,
+                  92.22284814514951
+                ]
+              },
+              "second_correct": 25825,
+              "second": {
+                "percent": 91.8581489649285,
+                "interval_percent": [
+                  91.49746626562566,
+                  92.22218240700161
+                ]
+              },
+              "fixed": 141,
+              "spoiled": 142,
+              "delta_pp": -0.0035569467169381803,
+              "interval_pp": [
+                -0.10336645036729387,
+                0.09622701079318431
+              ]
+            },
+            "truth_in_top_two": {
+              "first_correct": 27677,
+              "first": {
+                "percent": 98.44561428469801,
+                "interval_percent": [
+                  98.30538828404406,
+                  98.5793032825085
+                ]
+              },
+              "second_correct": 27666,
+              "second": {
+                "percent": 98.4064878708117,
+                "interval_percent": [
+                  98.26118061630382,
+                  98.54243731996506
+                ]
+              },
+              "fixed": 28,
+              "spoiled": 39,
+              "delta_pp": -0.03912641388631999,
+              "interval_pp": [
+                -0.08894375784261803,
+                0.010740792461037572
+              ]
+            }
+          },
+          "five": {
+            "n": 19320,
+            "full_assignment": {
+              "first_correct": 15789,
+              "first": {
+                "percent": 81.72360248447205,
+                "interval_percent": [
+                  81.19964225087328,
+                  82.25168517995928
+                ]
+              },
+              "second_correct": 15790,
+              "second": {
+                "percent": 81.7287784679089,
+                "interval_percent": [
+                  81.23475059829518,
+                  82.2406355123741
+                ]
+              },
+              "fixed": 197,
+              "spoiled": 196,
+              "delta_pp": 0.005175983436853002,
+              "interval_pp": [
+                -0.1802190510526522,
+                0.19462466693498065
+              ]
+            },
+            "W_pair": {
+              "first_correct": 17080,
+              "first": {
+                "percent": 88.40579710144928,
+                "interval_percent": [
+                  87.94757083852097,
+                  88.87455140100985
+                ]
+              },
+              "second_correct": 17056,
+              "second": {
+                "percent": 88.2815734989648,
+                "interval_percent": [
+                  87.84181838918306,
+                  88.73424104891579
+                ]
+              },
+              "fixed": 113,
+              "spoiled": 137,
+              "delta_pp": -0.12422360248447205,
+              "interval_pp": [
+                -0.27333844920054057,
+                0.025646417991123056
+              ]
+            },
+            "hadronic_b": {
+              "first_correct": 17410,
+              "first": {
+                "percent": 90.11387163561076,
+                "interval_percent": [
+                  89.76322924928651,
+                  90.46690626559291
+                ]
+              },
+              "second_correct": 17426,
+              "second": {
+                "percent": 90.19668737060042,
+                "interval_percent": [
+                  89.89623335548643,
+                  90.50922596972148
+                ]
+              },
+              "fixed": 137,
+              "spoiled": 121,
+              "delta_pp": 0.08281573498964803,
+              "interval_pp": [
+                -0.09462268419098573,
+                0.2638565145373723
+              ]
+            },
+            "leptonic_b": {
+              "first_correct": 17666,
+              "first": {
+                "percent": 91.43892339544514,
+                "interval_percent": [
+                  91.04120775337476,
+                  91.82972838569168
+                ]
+              },
+              "second_correct": 17686,
+              "second": {
+                "percent": 91.5424430641822,
+                "interval_percent": [
+                  91.17410609352424,
+                  91.89859228852342
+                ]
+              },
+              "fixed": 127,
+              "spoiled": 107,
+              "delta_pp": 0.10351966873706005,
+              "interval_pp": [
+                -0.04515046579571537,
+                0.25262387210966464
+              ]
+            },
+            "hadronic_top": {
+              "first_correct": 16084,
+              "first": {
+                "percent": 83.25051759834369,
+                "interval_percent": [
+                  82.74764143200856,
+                  83.78493275337537
+                ]
+              },
+              "second_correct": 16075,
+              "second": {
+                "percent": 83.20393374741201,
+                "interval_percent": [
+                  82.74087410114342,
+                  83.70679471277815
+                ]
+              },
+              "fixed": 179,
+              "spoiled": 188,
+              "delta_pp": -0.046583850931677016,
+              "interval_pp": [
+                -0.24372067680736897,
+                0.15510821046757745
+              ]
+            },
+            "truth_in_top_two": {
+              "first_correct": 17976,
+              "first": {
+                "percent": 93.04347826086956,
+                "interval_percent": [
+                  92.75310670243557,
+                  93.34579184119255
+                ]
+              },
+              "second_correct": 17989,
+              "second": {
+                "percent": 93.11076604554866,
+                "interval_percent": [
+                  92.77930937711204,
+                  93.4588851244865
+                ]
+              },
+              "fixed": 99,
+              "spoiled": 86,
+              "delta_pp": 0.06728778467908902,
+              "interval_pp": [
+                -0.06522175396347582,
+                0.20215911401142334
+              ]
+            }
+          },
+          "six_plus": {
+            "n": 12566,
+            "full_assignment": {
+              "first_correct": 9229,
+              "first": {
+                "percent": 73.44421454719084,
+                "interval_percent": [
+                  72.73738081086285,
+                  74.15656818356686
+                ]
+              },
+              "second_correct": 9296,
+              "second": {
+                "percent": 73.97739933152953,
+                "interval_percent": [
+                  73.27817559593652,
+                  74.66709669244644
+                ]
+              },
+              "fixed": 215,
+              "spoiled": 148,
+              "delta_pp": 0.5331847843386918,
+              "interval_pp": [
+                0.23205400673633375,
+                0.8286930675041493
+              ]
+            },
+            "W_pair": {
+              "first_correct": 10139,
+              "first": {
+                "percent": 80.68597803597008,
+                "interval_percent": [
+                  79.96473009832363,
+                  81.40676701302176
+                ]
+              },
+              "second_correct": 10190,
+              "second": {
+                "percent": 81.09183511061595,
+                "interval_percent": [
+                  80.3565584451895,
+                  81.82734499129015
+                ]
+              },
+              "fixed": 167,
+              "spoiled": 116,
+              "delta_pp": 0.4058570746458698,
+              "interval_pp": [
+                0.13639938284957098,
+                0.6707164057942673
+              ]
+            },
+            "hadronic_b": {
+              "first_correct": 11152,
+              "first": {
+                "percent": 88.74741365589686,
+                "interval_percent": [
+                  88.28185297986049,
+                  89.23138563014032
+                ]
+              },
+              "second_correct": 11178,
+              "second": {
+                "percent": 88.9543211841477,
+                "interval_percent": [
+                  88.40225391798937,
+                  89.47285626356698
+                ]
+              },
+              "fixed": 119,
+              "spoiled": 93,
+              "delta_pp": 0.20690752825083558,
+              "interval_pp": [
+                -0.032607876030137685,
+                0.4281111016520223
+              ]
+            },
+            "leptonic_b": {
+              "first_correct": 11307,
+              "first": {
+                "percent": 89.98090084354608,
+                "interval_percent": [
+                  89.46188205531305,
+                  90.50317297265389
+                ]
+              },
+              "second_correct": 11330,
+              "second": {
+                "percent": 90.1639344262295,
+                "interval_percent": [
+                  89.66377839620252,
+                  90.6520083542945
+                ]
+              },
+              "fixed": 114,
+              "spoiled": 91,
+              "delta_pp": 0.18303358268343148,
+              "interval_pp": [
+                -0.04014532671171863,
+                0.41216755253508097
+              ]
+            },
+            "hadronic_top": {
+              "first_correct": 9572,
+              "first": {
+                "percent": 76.1738023237307,
+                "interval_percent": [
+                  75.47297786546719,
+                  76.90092288935618
+                ]
+              },
+              "second_correct": 9619,
+              "second": {
+                "percent": 76.54782747095337,
+                "interval_percent": [
+                  75.7991895028053,
+                  77.28934028144671
+                ]
+              },
+              "fixed": 189,
+              "spoiled": 142,
+              "delta_pp": 0.37402514722266433,
+              "interval_pp": [
+                0.09358896119590329,
+                0.6424492875746777
+              ]
+            },
+            "truth_in_top_two": {
+              "first_correct": 10890,
+              "first": {
+                "percent": 86.6624224096769,
+                "interval_percent": [
+                  86.13656184246108,
+                  87.20920978448841
+                ]
+              },
+              "second_correct": 10911,
+              "second": {
+                "percent": 86.82954002864874,
+                "interval_percent": [
+                  86.26772830009983,
+                  87.42763396295024
+                ]
+              },
+              "fixed": 128,
+              "spoiled": 107,
+              "delta_pp": 0.16711761897182875,
+              "interval_pp": [
+                -0.054420288172075594,
+                0.3911125904967962
+              ]
+            }
+          },
+          "extra": {
+            "n": 31886,
+            "full_assignment": {
+              "first_correct": 25018,
+              "first": {
+                "percent": 78.4607664805871,
+                "interval_percent": [
+                  78.05057482833334,
+                  78.8785817620192
+                ]
+              },
+              "second_correct": 25086,
+              "second": {
+                "percent": 78.67402621840306,
+                "interval_percent": [
+                  78.32788903410145,
+                  79.02360628889403
+                ]
+              },
+              "fixed": 412,
+              "spoiled": 344,
+              "delta_pp": 0.2132597378159694,
+              "interval_pp": [
+                0.04509357777671778,
+                0.3824274871210609
+              ]
+            },
+            "W_pair": {
+              "first_correct": 27219,
+              "first": {
+                "percent": 85.36348240607164,
+                "interval_percent": [
+                  84.99605912336493,
+                  85.73715483668464
+                ]
+              },
+              "second_correct": 27246,
+              "second": {
+                "percent": 85.44815906667503,
+                "interval_percent": [
+                  85.09851150145201,
+                  85.79711976586897
+                ]
+              },
+              "fixed": 280,
+              "spoiled": 253,
+              "delta_pp": 0.08467666060339961,
+              "interval_pp": [
+                -0.05700563650060537,
+                0.23154765631198354
+              ]
+            },
+            "hadronic_b": {
+              "first_correct": 28562,
+              "first": {
+                "percent": 89.57536222793703,
+                "interval_percent": [
+                  89.30200718372765,
+                  89.85570077844706
+                ]
+              },
+              "second_correct": 28604,
+              "second": {
+                "percent": 89.70708147776453,
+                "interval_percent": [
+                  89.49105366996267,
+                  89.92871009780782
+                ]
+              },
+              "fixed": 256,
+              "spoiled": 214,
+              "delta_pp": 0.1317192498275105,
+              "interval_pp": [
+                -0.009450806827653492,
+                0.2713256793499601
+              ]
+            },
+            "leptonic_b": {
+              "first_correct": 28973,
+              "first": {
+                "percent": 90.86432917267766,
+                "interval_percent": [
+                  90.54023199282254,
+                  91.1807028895122
+                ]
+              },
+              "second_correct": 29016,
+              "second": {
+                "percent": 90.99918459512011,
+                "interval_percent": [
+                  90.72237706627034,
+                  91.26782621594995
+                ]
+              },
+              "fixed": 241,
+              "spoiled": 198,
+              "delta_pp": 0.13485542244245122,
+              "interval_pp": [
+                0.006436518979642785,
+                0.2650984937222241
+              ]
+            },
+            "hadronic_top": {
+              "first_correct": 25656,
+              "first": {
+                "percent": 80.46164460891927,
+                "interval_percent": [
+                  80.07107543759834,
+                  80.86278164754
+                ]
+              },
+              "second_correct": 25694,
+              "second": {
+                "percent": 80.58081916828702,
+                "interval_percent": [
+                  80.26185637576056,
+                  80.90383604636426
+                ]
+              },
+              "fixed": 368,
+              "spoiled": 330,
+              "delta_pp": 0.1191745593677476,
+              "interval_pp": [
+                -0.05330043697271604,
+                0.2948534030654285
+              ]
+            },
+            "truth_in_top_two": {
+              "first_correct": 28866,
+              "first": {
+                "percent": 90.528758702879,
+                "interval_percent": [
+                  90.2666837437558,
+                  90.79978191111273
+                ]
+              },
+              "second_correct": 28900,
+              "second": {
+                "percent": 90.63538857178699,
+                "interval_percent": [
+                  90.36382943366145,
+                  90.90659393323686
+                ]
+              },
+              "fixed": 227,
+              "spoiled": 193,
+              "delta_pp": 0.1066298689079847,
+              "interval_pp": [
+                -0.012454860860037819,
+                0.2302477706270002
+              ]
+            }
+          }
+        },
+        "hytop": {
+          "all": {
+            "n": 60000,
+            "full_assignment": {
+              "first_correct": 50751,
+              "first": {
+                "percent": 84.585,
+                "interval_percent": [
+                  84.31896185683068,
+                  84.85629346495968
+                ]
+              },
+              "second_correct": 50911,
+              "second": {
+                "percent": 84.85166666666667,
+                "interval_percent": [
+                  84.5821945841846,
+                  85.12322088582347
+                ]
+              },
+              "fixed": 543,
+              "spoiled": 383,
+              "delta_pp": 0.26666666666666666,
+              "interval_pp": [
+                0.16899736575113167,
+                0.36262308463559423
+              ]
+            },
+            "W_pair": {
+              "first_correct": 54210,
+              "first": {
+                "percent": 90.35,
+                "interval_percent": [
+                  90.14045744439431,
+                  90.5603576227971
+                ]
+              },
+              "second_correct": 54280,
+              "second": {
+                "percent": 90.46666666666667,
+                "interval_percent": [
+                  90.24417759841698,
+                  90.6903066470297
+                ]
+              },
+              "fixed": 338,
+              "spoiled": 268,
+              "delta_pp": 0.11666666666666668,
+              "interval_pp": [
+                0.03841227075396703,
+                0.19611461223457058
+              ]
+            },
+            "hadronic_b": {
+              "first_correct": 54571,
+              "first": {
+                "percent": 90.95166666666667,
+                "interval_percent": [
+                  90.73041766732999,
+                  91.17878744146977
+                ]
+              },
+              "second_correct": 54662,
+              "second": {
+                "percent": 91.10333333333334,
+                "interval_percent": [
+                  90.89036815495876,
+                  91.32812053092856
+                ]
+              },
+              "fixed": 381,
+              "spoiled": 290,
+              "delta_pp": 0.15166666666666667,
+              "interval_pp": [
+                0.06458008164237504,
+                0.2390404704584462
+              ]
+            },
+            "leptonic_b": {
+              "first_correct": 55328,
+              "first": {
+                "percent": 92.21333333333334,
+                "interval_percent": [
+                  91.98472582991079,
+                  92.43915460522231
+                ]
+              },
+              "second_correct": 55445,
+              "second": {
+                "percent": 92.40833333333333,
+                "interval_percent": [
+                  92.174245981182,
+                  92.63881577148442
+                ]
+              },
+              "fixed": 372,
+              "spoiled": 255,
+              "delta_pp": 0.19499999999999998,
+              "interval_pp": [
+                0.10230518804551272,
+                0.2886538553540284
+              ]
+            },
+            "hadronic_top": {
+              "first_correct": 51377,
+              "first": {
+                "percent": 85.62833333333333,
+                "interval_percent": [
+                  85.3756172458202,
+                  85.88886121082115
+                ]
+              },
+              "second_correct": 51519,
+              "second": {
+                "percent": 85.86500000000001,
+                "interval_percent": [
+                  85.61330418024258,
+                  86.11990046388269
+                ]
+              },
+              "fixed": 514,
+              "spoiled": 372,
+              "delta_pp": 0.23666666666666666,
+              "interval_pp": [
+                0.13668567532328987,
+                0.3340265223586188
+              ]
+            },
+            "truth_in_top_two": {
+              "first_correct": 56480,
+              "first": {
+                "percent": 94.13333333333334,
+                "interval_percent": [
+                  93.95836359423087,
+                  94.30946220022994
+                ]
+              },
+              "second_correct": 56566,
+              "second": {
+                "percent": 94.27666666666667,
+                "interval_percent": [
+                  94.09864564350252,
+                  94.44975975699275
+                ]
+              },
+              "fixed": 282,
+              "spoiled": 196,
+              "delta_pp": 0.14333333333333334,
+              "interval_pp": [
+                0.06486825135705451,
+                0.21851091587973753
+              ]
+            }
+          },
+          "four": {
+            "n": 28114,
+            "full_assignment": {
+              "first_correct": 25781,
+              "first": {
+                "percent": 91.70164330938323,
+                "interval_percent": [
+                  91.3239895253605,
+                  92.0838758371119
+                ]
+              },
+              "second_correct": 25825,
+              "second": {
+                "percent": 91.8581489649285,
+                "interval_percent": [
+                  91.49746626562566,
+                  92.22218240700161
+                ]
+              },
+              "fixed": 162,
+              "spoiled": 118,
+              "delta_pp": 0.15650565554527995,
+              "interval_pp": [
+                0.032149576220077955,
+                0.2839995974636012
+              ]
+            },
+            "W_pair": {
+              "first_correct": 27018,
+              "first": {
+                "percent": 96.10158639823575,
+                "interval_percent": [
+                  95.83782595613252,
+                  96.3656267104543
+                ]
+              },
+              "second_correct": 27034,
+              "second": {
+                "percent": 96.15849754570677,
+                "interval_percent": [
+                  95.88997850295706,
+                  96.42990679587713
+                ]
+              },
+              "fixed": 70,
+              "spoiled": 54,
+              "delta_pp": 0.056911147471010885,
+              "interval_pp": [
+                -0.04278723170961609,
+                0.16116373301016326
+              ]
+            },
+            "hadronic_b": {
+              "first_correct": 26025,
+              "first": {
+                "percent": 92.56953830831614,
+                "interval_percent": [
+                  92.22041888622583,
+                  92.92888229383155
+                ]
+              },
+              "second_correct": 26058,
+              "second": {
+                "percent": 92.6869175499751,
+                "interval_percent": [
+                  92.34464612839733,
+                  93.03606465937408
+                ]
+              },
+              "fixed": 148,
+              "spoiled": 115,
+              "delta_pp": 0.11737924165895995,
+              "interval_pp": [
+                0.0036015697137078907,
+                0.22922313683883083
+              ]
+            },
+            "leptonic_b": {
+              "first_correct": 26393,
+              "first": {
+                "percent": 93.87849470014939,
+                "interval_percent": [
+                  93.55993231406701,
+                  94.19071039809944
+                ]
+              },
+              "second_correct": 26429,
+              "second": {
+                "percent": 94.00654478195916,
+                "interval_percent": [
+                  93.69827988465258,
+                  94.31116086520846
+                ]
+              },
+              "fixed": 138,
+              "spoiled": 102,
+              "delta_pp": 0.12805008180977448,
+              "interval_pp": [
+                0.025529581034155143,
+                0.23084191248165348
+              ]
+            },
+            "hadronic_top": {
+              "first_correct": 25781,
+              "first": {
+                "percent": 91.70164330938323,
+                "interval_percent": [
+                  91.3239895253605,
+                  92.0838758371119
+                ]
+              },
+              "second_correct": 25825,
+              "second": {
+                "percent": 91.8581489649285,
+                "interval_percent": [
+                  91.49746626562566,
+                  92.22218240700161
+                ]
+              },
+              "fixed": 162,
+              "spoiled": 118,
+              "delta_pp": 0.15650565554527995,
+              "interval_pp": [
+                0.032149576220077955,
+                0.2839995974636012
+              ]
+            },
+            "truth_in_top_two": {
+              "first_correct": 27653,
+              "first": {
+                "percent": 98.3602475634915,
+                "interval_percent": [
+                  98.21332984384853,
+                  98.49715719441043
+                ]
+              },
+              "second_correct": 27666,
+              "second": {
+                "percent": 98.4064878708117,
+                "interval_percent": [
+                  98.26118061630382,
+                  98.54243731996506
+                ]
+              },
+              "fixed": 40,
+              "spoiled": 27,
+              "delta_pp": 0.04624030732019634,
+              "interval_pp": [
+                -0.025632624003431796,
+                0.11141475626340498
+              ]
+            }
+          },
+          "five": {
+            "n": 19320,
+            "full_assignment": {
+              "first_correct": 15739,
+              "first": {
+                "percent": 81.4648033126294,
+                "interval_percent": [
+                  81.01744275045668,
+                  81.93814349046434
+                ]
+              },
+              "second_correct": 15790,
+              "second": {
+                "percent": 81.7287784679089,
+                "interval_percent": [
+                  81.23475059829518,
+                  82.2406355123741
+                ]
+              },
+              "fixed": 202,
+              "spoiled": 151,
+              "delta_pp": 0.2639751552795031,
+              "interval_pp": [
+                0.08991034602720106,
+                0.43419222296551857
+              ]
+            },
+            "W_pair": {
+              "first_correct": 17034,
+              "first": {
+                "percent": 88.16770186335404,
+                "interval_percent": [
+                  87.76294122543693,
+                  88.59349574911242
+                ]
+              },
+              "second_correct": 17056,
+              "second": {
+                "percent": 88.2815734989648,
+                "interval_percent": [
+                  87.84181838918306,
+                  88.73424104891579
+                ]
+              },
+              "fixed": 132,
+              "spoiled": 110,
+              "delta_pp": 0.11387163561076605,
+              "interval_pp": [
+                -0.04136092971455439,
+                0.26649964316620267
+              ]
+            },
+            "hadronic_b": {
+              "first_correct": 17383,
+              "first": {
+                "percent": 89.97412008281573,
+                "interval_percent": [
+                  89.6262303099765,
+                  90.33168491629257
+                ]
+              },
+              "second_correct": 17426,
+              "second": {
+                "percent": 90.19668737060042,
+                "interval_percent": [
+                  89.89623335548643,
+                  90.50922596972148
+                ]
+              },
+              "fixed": 134,
+              "spoiled": 91,
+              "delta_pp": 0.2225672877846791,
+              "interval_pp": [
+                0.08319359464122869,
+                0.3641480626983456
+              ]
+            },
+            "leptonic_b": {
+              "first_correct": 17629,
+              "first": {
+                "percent": 91.24741200828157,
+                "interval_percent": [
+                  90.90398881369467,
+                  91.5882017141961
+                ]
+              },
+              "second_correct": 17686,
+              "second": {
+                "percent": 91.5424430641822,
+                "interval_percent": [
+                  91.17410609352424,
+                  91.89859228852342
+                ]
+              },
+              "fixed": 134,
+              "spoiled": 77,
+              "delta_pp": 0.2950310559006211,
+              "interval_pp": [
+                0.1450617486198294,
+                0.44643025116282387
+              ]
+            },
+            "hadronic_top": {
+              "first_correct": 16034,
+              "first": {
+                "percent": 82.99171842650104,
+                "interval_percent": [
+                  82.54032078138742,
+                  83.47683553511193
+                ]
+              },
+              "second_correct": 16075,
+              "second": {
+                "percent": 83.20393374741201,
+                "interval_percent": [
+                  82.74087410114342,
+                  83.70679471277815
+                ]
+              },
+              "fixed": 182,
+              "spoiled": 141,
+              "delta_pp": 0.21221532091097306,
+              "interval_pp": [
+                0.03065146109923222,
+                0.39231840701583576
+              ]
+            },
+            "truth_in_top_two": {
+              "first_correct": 17942,
+              "first": {
+                "percent": 92.86749482401656,
+                "interval_percent": [
+                  92.52855817970296,
+                  93.21284592923465
+                ]
+              },
+              "second_correct": 17989,
+              "second": {
+                "percent": 93.11076604554866,
+                "interval_percent": [
+                  92.77930937711204,
+                  93.4588851244865
+                ]
+              },
+              "fixed": 122,
+              "spoiled": 75,
+              "delta_pp": 0.2432712215320911,
+              "interval_pp": [
+                0.09299496776440197,
+                0.39119860302029646
+              ]
+            }
+          },
+          "six_plus": {
+            "n": 12566,
+            "full_assignment": {
+              "first_correct": 9231,
+              "first": {
+                "percent": 73.46013051090243,
+                "interval_percent": [
+                  72.79838000485734,
+                  74.12713683602186
+                ]
+              },
+              "second_correct": 9296,
+              "second": {
+                "percent": 73.97739933152953,
+                "interval_percent": [
+                  73.27817559593652,
+                  74.66709669244644
+                ]
+              },
+              "fixed": 179,
+              "spoiled": 114,
+              "delta_pp": 0.517268820627089,
+              "interval_pp": [
+                0.2819957480818211,
+                0.7589689407604898
+              ]
+            },
+            "W_pair": {
+              "first_correct": 10158,
+              "first": {
+                "percent": 80.8371796912303,
+                "interval_percent": [
+                  80.15798220980308,
+                  81.51701714132525
+                ]
+              },
+              "second_correct": 10190,
+              "second": {
+                "percent": 81.09183511061595,
+                "interval_percent": [
+                  80.3565584451895,
+                  81.82734499129015
+                ]
+              },
+              "fixed": 136,
+              "spoiled": 104,
+              "delta_pp": 0.25465541938564384,
+              "interval_pp": [
+                0.06556584734341354,
+                0.44444713870029073
+              ]
+            },
+            "hadronic_b": {
+              "first_correct": 11163,
+              "first": {
+                "percent": 88.83495145631069,
+                "interval_percent": [
+                  88.31939781415682,
+                  89.32285328578153
+                ]
+              },
+              "second_correct": 11178,
+              "second": {
+                "percent": 88.9543211841477,
+                "interval_percent": [
+                  88.40225391798937,
+                  89.47285626356698
+                ]
+              },
+              "fixed": 99,
+              "spoiled": 84,
+              "delta_pp": 0.11936972783702052,
+              "interval_pp": [
+                -0.09556441740033082,
+                0.3362823219928184
+              ]
+            },
+            "leptonic_b": {
+              "first_correct": 11306,
+              "first": {
+                "percent": 89.97294286169027,
+                "interval_percent": [
+                  89.4761810386669,
+                  90.45942200747461
+                ]
+              },
+              "second_correct": 11330,
+              "second": {
+                "percent": 90.1639344262295,
+                "interval_percent": [
+                  89.66377839620252,
+                  90.6520083542945
+                ]
+              },
+              "fixed": 100,
+              "spoiled": 76,
+              "delta_pp": 0.19099156453923286,
+              "interval_pp": [
+                0.0,
+                0.3726212487863112
+              ]
+            },
+            "hadronic_top": {
+              "first_correct": 9562,
+              "first": {
+                "percent": 76.0942225051727,
+                "interval_percent": [
+                  75.39121425864352,
+                  76.79892039007765
+                ]
+              },
+              "second_correct": 9619,
+              "second": {
+                "percent": 76.54782747095337,
+                "interval_percent": [
+                  75.7991895028053,
+                  77.28934028144671
+                ]
+              },
+              "fixed": 170,
+              "spoiled": 113,
+              "delta_pp": 0.453604965780678,
+              "interval_pp": [
+                0.20894489546955522,
+                0.7043923368507733
+              ]
+            },
+            "truth_in_top_two": {
+              "first_correct": 10885,
+              "first": {
+                "percent": 86.6226325003979,
+                "interval_percent": [
+                  86.04224593842933,
+                  87.24685430939446
+                ]
+              },
+              "second_correct": 10911,
+              "second": {
+                "percent": 86.82954002864874,
+                "interval_percent": [
+                  86.26772830009983,
+                  87.42763396295024
+                ]
+              },
+              "fixed": 120,
+              "spoiled": 94,
+              "delta_pp": 0.20690752825083558,
+              "interval_pp": [
+                0.0,
+                0.4149394475847744
+              ]
+            }
+          },
+          "extra": {
+            "n": 31886,
+            "full_assignment": {
+              "first_correct": 24970,
+              "first": {
+                "percent": 78.31023019506993,
+                "interval_percent": [
+                  78.00285889562339,
+                  78.62754941692988
+                ]
+              },
+              "second_correct": 25086,
+              "second": {
+                "percent": 78.67402621840306,
+                "interval_percent": [
+                  78.32788903410145,
+                  79.02360628889403
+                ]
+              },
+              "fixed": 381,
+              "spoiled": 265,
+              "delta_pp": 0.3637960233331243,
+              "interval_pp": [
+                0.22465978130114622,
+                0.4965959864933049
+              ]
+            },
+            "W_pair": {
+              "first_correct": 27192,
+              "first": {
+                "percent": 85.27880574546823,
+                "interval_percent": [
+                  84.9550111411462,
+                  85.59486049670667
+                ]
+              },
+              "second_correct": 27246,
+              "second": {
+                "percent": 85.44815906667503,
+                "interval_percent": [
+                  85.09851150145201,
+                  85.79711976586897
+                ]
+              },
+              "fixed": 268,
+              "spoiled": 214,
+              "delta_pp": 0.16935332120679922,
+              "interval_pp": [
+                0.04766050536803666,
+                0.28937278460128285
+              ]
+            },
+            "hadronic_b": {
+              "first_correct": 28546,
+              "first": {
+                "percent": 89.52518346609799,
+                "interval_percent": [
+                  89.31285527597693,
+                  89.74767606715835
+                ]
+              },
+              "second_correct": 28604,
+              "second": {
+                "percent": 89.70708147776453,
+                "interval_percent": [
+                  89.49105366996267,
+                  89.92871009780782
+                ]
+              },
+              "fixed": 233,
+              "spoiled": 175,
+              "delta_pp": 0.18189801166656214,
+              "interval_pp": [
+                0.0706700736896514,
+                0.2909266885834568
+              ]
+            },
+            "leptonic_b": {
+              "first_correct": 28935,
+              "first": {
+                "percent": 90.74515461330992,
+                "interval_percent": [
+                  90.49954584455234,
+                  90.98334594694239
+                ]
+              },
+              "second_correct": 29016,
+              "second": {
+                "percent": 90.99918459512011,
+                "interval_percent": [
+                  90.72237706627034,
+                  91.26782621594995
+                ]
+              },
+              "fixed": 234,
+              "spoiled": 153,
+              "delta_pp": 0.2540299818101988,
+              "interval_pp": [
+                0.12478983231937946,
+                0.37968636467435457
+              ]
+            },
+            "hadronic_top": {
+              "first_correct": 25596,
+              "first": {
+                "percent": 80.27347425202284,
+                "interval_percent": [
+                  79.97617899951085,
+                  80.58097566532027
+                ]
+              },
+              "second_correct": 25694,
+              "second": {
+                "percent": 80.58081916828702,
+                "interval_percent": [
+                  80.26185637576056,
+                  80.90383604636426
+                ]
+              },
+              "fixed": 352,
+              "spoiled": 254,
+              "delta_pp": 0.3073449162641912,
+              "interval_pp": [
+                0.1589764366912576,
+                0.45257889658996986
+              ]
+            },
+            "truth_in_top_two": {
+              "first_correct": 28827,
+              "first": {
+                "percent": 90.40644797089632,
+                "interval_percent": [
+                  90.14053520083712,
+                  90.68002007486517
+                ]
+              },
+              "second_correct": 28900,
+              "second": {
+                "percent": 90.63538857178699,
+                "interval_percent": [
+                  90.36382943366145,
+                  90.90659393323686
+                ]
+              },
+              "fixed": 242,
+              "spoiled": 169,
+              "delta_pp": 0.22894060089067303,
+              "interval_pp": [
+                0.09380379969465953,
+                0.36278726472350936
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

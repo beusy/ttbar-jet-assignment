@@ -1,0 +1,16 @@
+# Local data and generated outputs
+/work/
+*.h5
+*.hdf5
+*.root
+*.log
+*.tmp
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.so
+*.dylib
+.DS_Store
+.venv*/
+.env*
+.ipynb_checkpoints/

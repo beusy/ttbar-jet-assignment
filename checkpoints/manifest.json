@@ -1,0 +1,32 @@
+{
+  "weights": {
+    "binned/42": "1/6",
+    "binned/43": "1/6",
+    "binned/44": "1/6",
+    "hytop/42": "1/4",
+    "hytop/43": "1/4"
+  },
+  "files": {
+    "checkpoints/binned/42/args.json": "4b55e4af078db390d95ed13250d39c181ce396fdee9fd07a9a3589e4212205f2",
+    "checkpoints/binned/42/best.pt": "9cab21d5e552a9094cf22cb462d7723e3ce37d3d3d70b7c53b8366cf7094aa87",
+    "checkpoints/binned/42/normalizer.npy": "8af4c8c5e9d7e18c4ab5cc20823a1c7f0e13b438d3ec3b7591bea6ee43eb11a8",
+    "checkpoints/binned/43/args.json": "42b9383b1d5f06bf9c813951b9719a12b641de8eab29e9bbbc091d9d742260cd",
+    "checkpoints/binned/43/best.pt": "c01bd176bdff661e931e9cfe979945bd9e06c79668b3ddc58be146e570c5dd88",
+    "checkpoints/binned/43/normalizer.npy": "8af4c8c5e9d7e18c4ab5cc20823a1c7f0e13b438d3ec3b7591bea6ee43eb11a8",
+    "checkpoints/binned/44/args.json": "021571f96bb6367cb0aca026f8069cad1cfc1c0b7afc4f2f1e42975e0ab05e99",
+    "checkpoints/binned/44/best.pt": "9f080b8115bfb286b7b6e61c3539d210af895afa82874cf4374bee5a937b062a",
+    "checkpoints/binned/44/normalizer.npy": "8af4c8c5e9d7e18c4ab5cc20823a1c7f0e13b438d3ec3b7591bea6ee43eb11a8",
+    "checkpoints/hytop/42/best.pt": "147f061660abfc681058153f8afad2da6dc9b78254ad5fc8053628a385126c67",
+    "checkpoints/hytop/42/config.yaml": "9283e08fa19978b31e79088e0fe22883b5eff726af3381d055cfd79d4b23623b",
+    "checkpoints/hytop/42/stats.json": "62e223af2565bbf6c15cffd732d37c56fbba11894495c4137c247b551e0e3a8b",
+    "checkpoints/hytop/43/best.pt": "2603333becaec717e5e6417ad6aa58f0564f88df5d190a2f11ab8dea45ea8524",
+    "checkpoints/hytop/43/config.yaml": "68627def83054ee82ae6f54291c74042a842b4a1f8e1d9df123d2130aa0b4d7f",
+    "checkpoints/hytop/43/stats.json": "62e223af2565bbf6c15cffd732d37c56fbba11894495c4137c247b551e0e3a8b",
+    "checkpoints/plain/42/args.json": "6818b95afa725b506860ef76a5760e1863005433705f7642c439aec2eecafe44",
+    "checkpoints/plain/42/best.pt": "695a3de177f4d5db3fd58e687da8c4ace9a848a89e7b8469d40a8b588af68e66",
+    "checkpoints/plain/42/normalizer.npy": "8af4c8c5e9d7e18c4ab5cc20823a1c7f0e13b438d3ec3b7591bea6ee43eb11a8",
+    "checkpoints/plain/43/args.json": "579cadd24635f89fcc7e00de97c946f7f2a7882f16dc291baf8667ff44d33679",
+    "checkpoints/plain/43/best.pt": "c5e5c2864b7fe297517dc368d474c3ae4dfe18748f85762e873bfced5c86b13e",
+    "checkpoints/plain/43/normalizer.npy": "8af4c8c5e9d7e18c4ab5cc20823a1c7f0e13b438d3ec3b7591bea6ee43eb11a8"
+  }
+}

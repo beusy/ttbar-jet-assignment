@@ -1,0 +1,23 @@
+{
+  "hdf5": "data",
+  "name": "merged_graph_full_s42",
+  "out": "results",
+  "seed": 42,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 512,
+  "epochs": 50,
+  "patience": 8,
+  "ema_decay": 0.999,
+  "splits": [
+    "val"
+  ],
+  "eval_only": false,
+  "pairwise": false,
+  "ablate": [],
+  "ple_bins": 0,
+  "workers": 4,
+  "device": "cuda",
+  "resume": false,
+  "stop_after_epoch": null
+}

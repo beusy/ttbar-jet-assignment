@@ -1,0 +1,20 @@
+{
+  "hyper": {
+    "original_sha256": "5050c1112270cba653af6f1cd9f2d3ab0db3bd7f3d75cc493a71268dd58ef57c",
+    "inference_sha256": "166bbe2edcc8aeeb262b16ff983392ba4c9ab666c24a3470b4a0031f8add2119",
+    "epoch": 36,
+    "identical_tensors": 85,
+    "relative_path_keys": []
+  },
+  "spanet": {
+    "original_sha256": "dbd0da3ef52fd6a8130352f1607edc8afaa0ca885c3bb081bb1ffc1e1865ec4b",
+    "inference_sha256": "da9e05f001e0b1360c60fd20dab4f4ccb91760fdbe83800c36c144af04772feb",
+    "epoch": 20,
+    "identical_tensors": 1019,
+    "relative_path_keys": [
+      "event_info_file",
+      "training_file",
+      "validation_file"
+    ]
+  }
+}
