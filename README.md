@@ -1,6 +1,6 @@
 # Jet assignment in semileptonic top-quark pair events
 
-**Don van Beusichem, Jason Huang and Prince Kumar** · Brown University · PHYS 2550
+**Jason Huang, Prince Kumar and Don van Beusichem** · Brown University · PHYS 2550
 
 Given a lepton, missing transverse momentum and up to ten jets, which four jets came from the top-quark decays? We assign one b jet to each top and two jets to the hadronic W. The W daughters can exchange places. Each jet can fill only one role.
 
