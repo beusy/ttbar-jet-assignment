@@ -12,16 +12,11 @@ import h5py
 import numpy as np
 import torch
 import torch.nn.functional as F
-from torch.optim.swa_utils import AveragedModel, get_ema_multi_avg_fn
 
-from ..hytop.train import build_optimizer, build_scheduler
-from ..hytop.utils import configure_backends, count_parameters, get_device, set_seed, setup_logger
-
-from . import run_state
-from ..hytop.utils import save_checkpoint
+from .. import training
 from .evaluate import TARGET_PATHS, assignment_accuracy, load_features
 from .features import batch, read_block, topology
-from .model import ABLATIONS, PLE_COLS, MergedGraph, from_state_dict
+from .model import PLE_COLS, MergedGraph, from_state_dict
 
 FILES = {"train": "train-000.h5", "val": "validation-000.h5", "test": "test-000.h5"}
 BLOCKS = (22, 7, 6, 22, 6)   # standardised inputs of physical.cpp per jet, event, edge, H and L candidate
@@ -173,10 +168,6 @@ def main():
     ap.add_argument("--splits", nargs="+", default=["val", "test"], choices=["val", "test"],
                     help="splits evaluated with the best checkpoint at the end")
     ap.add_argument("--eval-only", action="store_true", help="evaluate runs/<name> without training")
-    ap.add_argument("--pairwise", action="store_true", help="add the links of the leptonic b to each hadronic "
-                    "jet (model.py); --eval-only takes this from the checkpoint")
-    ap.add_argument("--ablate", nargs="*", default=[], choices=ABLATIONS,
-                    help="remove inputs or shrink H (model.py ABLATIONS); saved in the checkpoint")
     ap.add_argument("--ple-bins", type=int, default=0, help="add bin codes of the jet inputs with this many "
                     "training-quantile bins (model.py bin_codes); saved in the checkpoint")
     ap.add_argument("--workers", type=int, default=4, help="threads computing the inputs")
@@ -186,28 +177,24 @@ def main():
     a = ap.parse_args()
     if a.splits != ["val"]:
         ap.error("this campaign uses --splits val")
-    run_state.install_signals()
+    training.install_signals()
 
     run, h5dir = Path(a.out) / a.name, Path(a.hdf5)
-    log = setup_logger(run, name="merged_graph")
-    device = get_device(a.device)
-    if a.device == "cuda" and device.type != "cuda":
-        raise RuntimeError("CUDA was requested but unavailable")
-    configure_backends(device)
-    set_seed(a.seed)
+    log = training.setup_logger(run, "merged_graph")
+    device = training.get_device(a.device)
+    training.set_seed(a.seed)
     build = tempfile.TemporaryDirectory()
     native = load_features(build.name)
-    model = MergedGraph(pairwise=a.pairwise, ablate=a.ablate, ple_bins=a.ple_bins).to(device)
-    log.info(f"merged graph{' + pairwise links' if a.pairwise else ''}{' ablate ' + ','.join(a.ablate) if a.ablate else ''}"
-             f"{f' + {a.ple_bins}-bin codes' if a.ple_bins else ''}, "
-             f"{count_parameters(model):,} parameters, {device}")
+    model = MergedGraph(ple_bins=a.ple_bins).to(device)
+    log.info(f"merged graph{f' + {a.ple_bins}-bin codes' if a.ple_bins else ''}, "
+             f"{training.count_parameters(model):,} parameters, {device}")
     splits = {}
 
     if not a.eval_only:
         if a.resume != (run / "last.pt").exists():
             raise ValueError("--resume must match the presence of last.pt")
         if not a.resume:
-            run_state.atomic_json(vars(a), run / "args.json")
+            training.atomic_json(vars(a), run / "args.json")
         rng = np.random.default_rng(a.seed)
         t0 = time.time()
         splits["train"], splits["val"] = (load_split(h5dir / FILES[s]) for s in ("train", "val"))
@@ -222,19 +209,15 @@ def main():
             model.ple_edges.copy_(torch.from_numpy(ple_edges(splits["train"], norm, native, a.ple_bins)))
         log.info(f"{len(splits['train'][2]):,} training and {len(splits['val'][2]):,} validation events; "
                  f"input scaling fitted on the training events ({time.time() - t0:.0f} s)")
-        cfg = {"training": {"optimizer": "adamw", "lr": a.lr, "weight_decay": a.weight_decay, "epochs": a.epochs,
-                            "scheduler": "cosine", "warmup_epochs": 1, "min_lr": 1e-6}}
-        opt = build_optimizer(model, cfg, device)
-        sched, per_step = build_scheduler(opt, cfg, len(batches_of(splits["train"][3], a.batch_size)), "min")
-        assert per_step
-        # use_buffers=False: the only buffers are the integer index tables, which an EMA would corrupt.
-        ema = AveragedModel(model, multi_avg_fn=get_ema_multi_avg_fn(a.ema_decay), use_buffers=False)
+        opt = training.build_optimizer(model, a.lr, a.weight_decay, device)
+        sched = training.build_scheduler(opt, a.lr, a.epochs, len(batches_of(splits["train"][3], a.batch_size)))
+        ema = training.build_ema(model, a.ema_decay)
         best, bad, history = math.inf, 0, []
         best_weights = None
         if a.resume:
-            history, best_weights, best, bad = run_state.restore(run, a, model, ema, opt, sched, rng)
-            save_checkpoint(best_weights, run / "best.pt")
-            run_state.atomic_json(history, run / "history.json")
+            history, best_weights, best, bad = training.restore(run, a, model, ema, opt, sched, rng)
+            training.save_checkpoint(best_weights, run / "best.pt")
+            training.atomic_json(history, run / "history.json")
             log.info(f"resuming after epoch {len(history)}")
         for epoch in range(len(history) + 1, a.epochs + 1):
             if bad >= a.patience:
@@ -264,19 +247,19 @@ def main():
             history.append({"epoch": epoch, "lr": opt.param_groups[0]["lr"], "train_loss": train_loss,
                             "val_loss": val_loss, "val_full_event": val_full, "train_seconds": t_train})
             history[-1]["epoch_seconds"] = time.time() - t0
-            run_state.checkpoint(run, a, model, ema, opt, sched, rng, history, best_weights, best, bad)
+            training.checkpoint(run, a, model, ema, opt, sched, history, best_weights, best, bad, rng)
             if improved:
-                save_checkpoint(best_weights, run / "best.pt")
+                training.save_checkpoint(best_weights, run / "best.pt")
                 out = run / "eval_val"
                 out.mkdir(exist_ok=True)
-                run_state.predictions(out / "assignments.npz", val_ids, pred, runner, scores)
+                training.predictions(out / "assignments.npz", val_ids, pred, runner, scores)
                 result = {"split": "val", "events": len(pred), "loss": val_loss} | summary(pred, splits["val"])
-                run_state.atomic_json(result, out / "metrics.json")
-            run_state.atomic_json(history, run / "history.json")
+                training.atomic_json(result, out / "metrics.json")
+            training.atomic_json(history, run / "history.json")
             log.info(f"epoch {epoch:3d} | train loss {train_loss:.4f} ({seen / t_train:.0f} events/s) | val loss "
                      f"{val_loss:.4f} full event {100 * val_full:.2f}% | lr {history[-1]['lr']:.2e}"
                      f"{' *' if improved else ''}")
-            if (run_state.stop_requested or epoch == a.stop_after_epoch) and epoch < a.epochs and bad < a.patience:
+            if (training.stop_requested or epoch == a.stop_after_epoch) and epoch < a.epochs and bad < a.patience:
                 log.info(f"stopped at committed epoch {epoch}; resume from last.pt")
                 return
             if bad >= a.patience:
@@ -293,8 +276,8 @@ def main():
         out.mkdir(exist_ok=True)
         with h5py.File(h5dir / FILES[s], "r") as h5:
             ids = h5["META/source_uuid"][:], h5["META/source_entry"][:]
-        run_state.predictions(out / "assignments.npz", ids, pred, runner, scores)
-        run_state.atomic_json(m, out / "metrics.json")
+        training.predictions(out / "assignments.npz", ids, pred, runner, scores)
+        training.atomic_json(m, out / "metrics.json")
         log.info(f"[{s}] full event {100 * m['full_assignment']:.2f}%, hadronic top {100 * m['hadronic_top']:.2f}%, "
                  f"W pair {100 * m['W_pair']:.2f}%, b_lep {100 * m['leptonic_b']:.2f}% ({len(pred):,} events)")
 

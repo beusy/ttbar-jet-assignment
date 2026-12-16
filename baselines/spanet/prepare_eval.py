@@ -1,41 +1,19 @@
-"""Create evaluation features using frozen 800k statistics and the group’s original CSR reader."""
+"""Create the SPA-Net input file of one split with the frozen 800k statistics."""
 
 import argparse
 import json
-import logging
 from pathlib import Path
-import sys
-from tempfile import TemporaryDirectory
 
 import yaml
-from prepare import CSR, HERE, ROOT, convert
-
-sys.path.insert(0, str(ROOT))
-from toprec.hytop.data.convert import convert_split
+from prepare import HERE, convert
 
 
 def prepare_split(source, out, split, n):
-    cfg = yaml.safe_load((CSR / "config.yaml").read_text())
-    cfg["data"]["val_files"] = [str(source.resolve())]
-    cfg["data"]["chunk_size"] = 4096
     inputs = yaml.safe_load((HERE / "event.yaml").read_text())["INPUTS"]
-    stats = json.loads((CSR / "stats.json").read_text())
     out.mkdir(parents=True, exist_ok=True)
     if any((out / name).exists() for name in (split + ".h5", split + "_keys.h5")):
         raise FileExistsError(out / split)
-    with TemporaryDirectory(dir=out) as tmp:
-        cache = Path(tmp) / "csr"
-        convert_split(cfg, "val", cache, False, logging.getLogger())
-        return convert(
-            split,
-            n,
-            inputs,
-            stats,
-            cfg["preprocessing"]["clip"],
-            raw_path=source,
-            cache_path=cache,
-            out_dir=out,
-        )
+    return convert(split, n, inputs, raw_path=source, out_dir=out)
 
 
 if __name__ == "__main__":

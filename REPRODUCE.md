@@ -55,6 +55,6 @@ ln -s "$RELEASE/hdf5/train-000.h5" work/selection/train-000.h5
 python -m toprec.train binned/42 --hdf5 work/selection --out work/fits
 ```
 
-Repeat that command with `binned/43`, `binned/44`, `hytop/42` and `hytop/43` for the other members. `plain/42` and `plain/43` are separate controls. Add `--resume` with the same output directory to continue an interrupted fit. The two HyTOP fits can share the converted training cache. The bundled ensemble always uses the supplied weights. New fits stay separate and can vary with hardware or numerical precision.
+Repeat that command with `binned/43`, `binned/44`, `hytop/42` and `hytop/43` for the other members. `plain/42` and `plain/43` are separate controls. Add `--resume` with the same output directory to continue an interrupted fit. The bundled ensemble always uses the supplied weights. New fits stay separate and can vary with hardware or numerical precision.
 
 The [reference instructions](baselines/README.md) cover the two upstream models.

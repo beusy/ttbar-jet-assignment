@@ -1,10 +1,8 @@
 """Predict the frozen equal-family mixture on one release shard with measured features only."""
 
 import argparse
-import copy
 import hashlib
 import json
-import logging
 import tempfile
 import time
 from pathlib import Path
@@ -17,31 +15,10 @@ from .metrics import keys, require, sorted_keys
 from .merged_graph.features import batch, read_block, topology
 from .merged_graph.evaluate import load_features
 from .merged_graph.model import from_state_dict
-from .hytop.config import load_config
-from .hytop.data.convert import convert_split
-from .hytop.data.dataset import GraphStore, build_loader
-from .hytop.models import build_model
-from .hytop.utils import load_checkpoint, load_json
+from .hytop.data import batch as hytop_batch, read_events
+from .hytop.model import load_model
 
 REPO = Path(__file__).resolve().parents[1]
-
-
-def scatter_candidates(combos, cids, valid, probs, out_rows, block, lookup):
-    # Unlike per-node predictions, graph_index selects the event for a full hypothesis.
-    event, slot = np.nonzero(valid)
-    cand = combos[cids[event, slot]]
-    n = lookup.shape[0]
-    require(((cand >= 0) & (cand < n)).all(), "Shortlist contains a padded jet")
-    ci = lookup[tuple(cand.T)]
-    require((ci >= 0).all(), "Shortlist contains a repeated jet")
-    key = event.astype(np.int64) * block.shape[1] + ci
-    require(len(np.unique(key)) == len(key), "Shortlist contains a duplicate W-symmetric assignment")
-    block[out_rows[event], ci] = probs[event, slot]
-    require(
-        np.allclose(block[out_rows].sum(1, dtype="d"), 1, rtol=0, atol=2e-5), "Shortlist probability lost"
-    )
-    # Positive mass is required here so support coverage can be recovered from the stored probabilities.
-    require(np.all(probs[event, slot] > 0), "Softmax underflow inside selected shortlist")
 
 
 def w_membership(prob, table, n):
@@ -134,18 +111,7 @@ def main():
         )
         for p in gp
     ]
-    configs = [load_config(p / "config.yaml", []) for p in sp]
-    for name in ("data", "labels", "preprocessing", "loader"):
-        require(configs[0][name] == configs[1][name], "Slim input definitions differ between seeds")
-    sm = []
-    for cfg, p in zip(configs, sp):
-        model = build_model(cfg, load_json(p / "stats.json"))
-        model.load_state_dict(load_checkpoint(p / "best.pt")["model"])
-        sm.append(model.eval())
-    cfg = copy.deepcopy(configs[0])
-    cfg["labels"].update(node_mode="none", graph_key=None)
-    cfg["data"].update(val_files=[str(a.hdf5.resolve())], max_events=None)
-    cfg["loader"].update(num_workers=0, eval_batch_size=min(cfg["loader"].get("eval_batch_size", 128), 128))
+    sm = [load_model(p / "best.pt").eval() for p in sp]
 
     with tempfile.TemporaryDirectory(dir=a.scratch) as d:
         tmp = Path(d)
@@ -158,13 +124,10 @@ def main():
             tables = {n: topology(n) for n in np.unique(counts)}
             group = {n: np.flatnonzero(counts == n) for n in tables}
             subrow = np.empty(len(key), dtype=np.intp)
-            mix, lookup = {}, {}
+            mix = {}
             for n, table in tables.items():
                 subrow[group[n]] = np.arange(len(group[n]))
                 mix[n] = np.memmap(tmp / f"mix{n}.bin", "f4", "w+", shape=(len(group[n]), len(table)))
-                lookup[n] = np.full((n,) * 4, -1, dtype="i4")
-                lookup[n][tuple(table.T)] = np.arange(len(table))
-                lookup[n][tuple(table[:, [0, 2, 1, 3]].T)] = np.arange(len(table))
             outputs = {
                 tag: {
                     "pred": np.empty((len(key), 4), dtype="i1"),
@@ -185,40 +148,19 @@ def main():
                         mix[n][idx] = p * (1.0 / 2 / 3)
                     else:
                         mix[n][idx] += p * (1.0 / 2 / 3)
-        proc = tmp / "csr"
-        convert_split(cfg, "val", proc, False, logging.getLogger("predict"))
-        event_index = np.load(proc / "event_index.npy")
-        np.testing.assert_array_equal(np.sort(event_index), np.arange(len(counts)))
-        store = GraphStore(proc, in_memory=False)
-        seen = np.zeros(len(counts), dtype=bool)
-        for b in build_loader(cfg, store, train=False, device=torch.device("cpu")):
-            rows = event_index[b.graph_index.numpy()]
-            require(b.y_node is None and b.y_graph is None, "Unexpected inference labels")
-            require(len(np.unique(rows)) == len(rows) and not seen[rows].any(), "Repeated rows")
-            seen[rows] = True
-            for s, model in enumerate(sm):
-                out = model(b)
-                combos = out["triplet_combos"].numpy()
-                valid = out["rerank_valid"]
-                p = out["rerank_logits"].float().masked_fill(~valid, -torch.inf).softmax(1).numpy()
-                cids = out["rerank_cids"].numpy()
-                for n in np.unique(counts[rows]):
-                    pick = counts[rows] == n
-                    which = rows[pick]
-                    dense = np.zeros((len(which), len(tables[n])), dtype="f4")
-                    scatter_candidates(
-                        combos,
-                        cids[pick],
-                        valid.numpy()[pick],
-                        p[pick],
-                        np.arange(len(which)),
-                        dense,
-                        lookup[n],
-                    )
+        x, jets = read_events(a.hdf5)
+        np.testing.assert_array_equal(jets, counts)
+        for n, rows in group.items():
+            for first in range(0, len(rows), 128):
+                which = rows[first : first + 128]
+                nodes = torch.from_numpy(hytop_batch(x, jets, which))
+                for s, model in enumerate(sm):
+                    out = model(nodes)
+                    # Assignments outside the shortlist keep zero probability.
+                    p = torch.zeros_like(out["quick"]).scatter_(1, out["shortlist"], out["joint"].softmax(1)).numpy()
                     if s == 0:
-                        save_top(dense, tables[n], which, outputs["slim42"])
-                    mix[n][subrow[which]] += dense * (1.0 / 2 / 2)
-        require(seen.all(), "Incomplete predictions")
+                        save_top(p, tables[n], which, outputs["slim42"])
+                    mix[n][subrow[which]] += p * (1.0 / 2 / 2)
         for n, rows in group.items():
             for start_row in range(0, len(rows), 128):
                 sl = slice(start_row, start_row + 128)

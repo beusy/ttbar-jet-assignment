@@ -6,11 +6,8 @@ import json
 from pathlib import Path
 import subprocess
 import sys
-import tempfile
 
 import h5py
-import numpy as np
-import yaml
 
 from .metrics import read_open
 
@@ -39,51 +36,18 @@ def train(args):
     seed_dir = out / args.name.replace("/", "-")
     if seed_dir.exists() and not args.resume:
         raise ValueError("Output run already exists. Use --resume or another output directory.")
-    if args.name.startswith(("binned/", "plain/")):
-        recipe = json.loads((source / "args.json").read_text())
-        opts = ["--hdf5", data, "--out", out, "--name", seed_dir.name, "--splits", "val"]
-        for field in (
-            "seed",
-            "lr",
-            "weight_decay",
-            "batch_size",
-            "epochs",
-            "patience",
-            "ema_decay",
-            "ple_bins",
-            "workers",
-            "device",
-        ):
-            opts.extend(["--" + field.replace("_", "-"), recipe[field]])
-        run("toprec.merged_graph.train", *opts, *(["--resume"] if args.resume else []))
-        return
-    config = yaml.safe_load((source / "config.yaml").read_text())
-    processed = out / "csr"
-    config["experiment"]["output_dir"] = str(out)
-    config["data"].update(
-        train_files=[str(data / "train-000.h5")],
-        val_files=[str(data / "validation-000.h5")],
-        processed_dir=str(processed),
-    )
-    with tempfile.TemporaryDirectory() as cache:
-        config_path = Path(cache) / "recipe.yaml"
-        config_path.write_text(yaml.safe_dump(config, sort_keys=False))
-        run("toprec.hytop.data.convert", "--config", config_path, "--splits", "train", "val")
-        if args.resume:
-            run("toprec.hytop.train", "--resume", seed_dir)
-        else:
-            run("toprec.hytop.train", "--config", config_path, "--directory", seed_dir)
-    with np.load(seed_dir / "eval_val/predictions.npz") as predictions:
-        pred = predictions["triplet_local"].astype("i1")
-    with h5py.File(data / "validation-000.h5") as shard:
-        rows = np.load(processed / "val/event_index.npy")
-        np.testing.assert_array_equal(rows, np.arange(len(pred)))
-        np.savez_compressed(
-            seed_dir / "eval_val/assignments.npz",
-            pred=pred,
-            source_uuid=shard["META/source_uuid"][:],
-            source_entry=shard["META/source_entry"][:],
-        )
+    recipe = json.loads((source / "args.json").read_text())
+    opts = ["--hdf5", data, "--out", out, "--name", seed_dir.name]
+    fields = ["seed", "lr", "weight_decay", "batch_size", "epochs", "patience", "ema_decay", "device"]
+    if args.name.startswith("hytop/"):
+        module = "toprec.hytop.train"
+    else:
+        module = "toprec.merged_graph.train"
+        fields += ["ple_bins", "workers"]
+        opts += ["--splits", "val"]
+    for field in fields:
+        opts += ["--" + field.replace("_", "-"), recipe[field]]
+    run(module, *opts, *(["--resume"] if args.resume else []))
 
 
 if __name__ == "__main__":

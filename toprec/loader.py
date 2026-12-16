@@ -1,61 +1,8 @@
-"""Portable, model-independent reader for the paired TT2Q classroom dataset.
+"""Target names and assignment accuracy of the TT2Q release."""
 
-Requires numpy and h5py. Never loads truth metadata as model features.
-"""
-
-from pathlib import Path
-
-import h5py
 import numpy as np
 
 TARGET_PATHS = ("had_top/b", "had_top/q1", "had_top/q2", "lep_top/b")
-
-
-def batches(
-    directory,
-    split="train",
-    *,
-    jet_features,
-    batch_size=1024,
-    event_features=(
-        "lepton_log1p_pt",
-        "lepton_eta",
-        "lepton_sin_phi",
-        "lepton_cos_phi",
-        "lepton_charge",
-        "MET_log1p_pt",
-        "MET_sin_phi",
-        "MET_cos_phi",
-    ),
-):
-    """Yield unstandardized inputs, masks and labels; choose features explicitly.
-
-    Rows are grouped by source file. Training code should shuffle training rows
-    or use a shuffle buffer; preserve the provided validation/test membership.
-    Fit any standardization on valid training values only, then reset invalid
-    entries to zero. Validity masks can also be concatenated to model inputs.
-    """
-    paths = sorted((Path(directory) / "hdf5").glob(f"{split}-*.h5"))
-    if not paths:
-        raise FileNotFoundError(f"No HDF5 shards for {split}")
-    if not jet_features or not event_features or batch_size < 1:
-        raise ValueError("Choose jet/event features and a positive batch size")
-    for path in paths:
-        with h5py.File(path, "r") as f:
-            if not f.attrs["complete"]:
-                raise ValueError(f"Incomplete shard: {path}")
-            for start in range(0, len(f["INPUTS/Jets/MASK"]), batch_size):
-                rows = slice(start, start + batch_size)
-                yield {
-                    "jets": np.stack([f[f"INPUTS/Jets/{x}"][rows] for x in jet_features], -1),
-                    "jet_mask": f["INPUTS/Jets/MASK"][rows],
-                    "jet_feature_valid": np.stack([f[f"VALIDITY/Jets/{x}"][rows] for x in jet_features], -1),
-                    "event": np.stack([f[f"INPUTS/Event/{x}"][rows] for x in event_features], -1),
-                    "event_feature_valid": np.stack(
-                        [f[f"VALIDITY/Event/{x}"][rows] for x in event_features], -1
-                    ),
-                    "targets": np.stack([f[f"TARGETS/{x}"][rows] for x in TARGET_PATHS], -1),
-                }
 
 
 def assignment_accuracy(predicted, target, jet_mask):
